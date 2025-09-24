@@ -58,7 +58,7 @@ firebase deploy
 
 ## 🤝 Contribution
 
-We welcome contributions! Feel free to open issues and submit pull requests.
+We welcome contributions!! Feel free to open issues and submit pull requests.
 
 ## 📜 License
 
