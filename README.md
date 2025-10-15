@@ -25,7 +25,7 @@ WildGuard is a platform designed to help people find the best NGOs and shelters 
 ### Prerequisites
 - 🦊 Node.js (latest LTS recommended)
 - 📦 npm or yarn
-- 🔥 Firebase CLI (for deployment and local testing)
+- 🔥 Firebase CLI (for Deployment and Local testing)
 
 ### Steps
 1. 🏕️ Clone the repository:
