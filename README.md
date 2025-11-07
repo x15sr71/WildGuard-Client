@@ -46,7 +46,7 @@ WildGuard is a platform designed to help people find the best NGOs and shelters 
    ```
 4. 🚀 Start the development server:
    ```sh
-   npm run dev  # or yarn dev
+   npm run dev
    ```
 
 ## 🌍 Deployment
