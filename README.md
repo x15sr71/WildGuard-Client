@@ -28,28 +28,28 @@ WildGuard is a platform designed to help people find the best NGOs and shelters 
 - 🔥 Firebase CLI (for Deployment and Local testing)
 
 ### Steps
-1. 🏕️ Clone the repository:
+1. Clone the repository:
    ```sh
    git clone https://github.com/yourusername/wildguard-client.git
    cd wildguard-client
    ```
-2. 📥 Install dependencies:
+2. Install dependencies:
    ```sh
    npm install  # or yarn install
    ```
-3. 📝 Set up environment variables:
+3. Set up environment variables:
    Create a `.env` file and add required API keys:
    ```env
    VITE_FIREBASE_API_KEY=your_firebase_api_key
    VITE_GOOGLE_MAPS_API_KEY=your_google_maps_api_key
    VITE_BACKEND_URL=https://your-backend-url.com
    ```
-4. 🚀 Start the development server:
+4. Start the development server:
    ```sh
    npm run dev
    ```
 
-## 🌍 Deployment
+## Deployment
 
 To deploy to Firebase Hosting:
 ```sh
