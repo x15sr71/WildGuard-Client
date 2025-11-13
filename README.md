@@ -18,7 +18,7 @@ WildGuard is a platform designed to help people find the best NGOs and shelters 
 - **Backend (Connected API)**: Node.js (Express) with PostgreSQL (Google Cloud SQL)
 - **Database ORM**: Prisma (Supabase PostgreSQL for development)
 - **Authentication**: Firebase
-- **Hosting**: Firebase Hosting
+- **Hosting**: Firebase 
 
 ## ⚙️ Installation
 
