@@ -35,7 +35,7 @@ WildGuard is a platform designed to help people find the best NGOs and shelters 
    ```
 2. Install dependencies:
    ```sh
-   npm install  # or yarn install
+   npm install  
    ```
 3. Set up environment variables:
    Create a `.env` file and add required API keys:
