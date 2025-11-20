@@ -65,5 +65,5 @@ We welcome contributions! Feel free to open issues and submit pull requests.
 WildGuard is licensed under the MIT License.
 
 ## 📩 Contact
-For any inquiries, reach out to chandraguptsingh1729@gmail.comwwwww
+For any inquiries, reach out to chandraguptsingh1729@gmail.com
 
