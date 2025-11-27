@@ -4,9 +4,9 @@ WildGuard is a platform designed to help people find the best NGOs and shelters 
 
 ## 🌿 Features
 
-- **🔍 Search for NGOs & Organizations**: Users can easily find nearby NGOs and shelters for wildlife assistance.
-- **📸 AI-Powered Image Recognition**: Utilize Google AI Vision to identify animals and suggest relevant NGOs.
-- **🦸 Volunteer & NGO Registration**: Allows individuals to sign up as volunteers and organizations to register their shelters.
+- **🔍 Search for NGOs & Organizations**: Users can easily find nearby NGOs & shelters for wildlife assistance.
+- **📸 AI-Powered Image Recognition**: Utilize Google AI Vision to identify animals & suggest relevant NGOs.
+- **🦸 Volunteer & NGO Registration**: Allows individuals to sign up as volunteers & organizations to register their shelters.
 - **🗺️ Interactive Google Maps Integration**: Displays NGO locations with navigation assistance.
 - **🎨 Modern UI/UX**: Built with Tailwind CSS and ShadCN UI for a Sleek and Responsive design.
 - **🔐 Firebase Authentication**: Secure user authentication using Firebase.
