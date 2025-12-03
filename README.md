@@ -38,7 +38,7 @@ WildGuard is a platform designed to help people find the best NGOs and shelters 
    npm install  
    ```
 3. Set up environment variables:
-   Create a `.env` file and add required API keys:
+   Create a `.env` file & add required API keys:
    ```env
    VITE_FIREBASE_API_KEY=your_firebase_api_key
    VITE_GOOGLE_MAPS_API_KEY=your_google_maps_api_key
