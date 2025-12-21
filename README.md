@@ -1,6 +1,6 @@
 # 🐾 WildGuard Client
 
-WildGuard is a platform designed to help people find the best NGOs and shelters for wildlife in need. The client-side of WildGuard is built using React, Tailwind CSS, ShadCN UI, and Vite, providing a seamless & intuitive experience for users.
+WildGuard is a platform designed to help people find the best NGOs and shelters for wildlife in need. The client-side of WildGuard is built using React, Tailwind CSS, ShadCN UI, & Vite, providing a seamless & intuitive experience for users.
 
 ## 🌿 Features
 
