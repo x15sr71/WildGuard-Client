@@ -18,7 +18,46 @@ WildGuard is a platform designed to help people find the best NGOs & shelters fo
 - **Backend (Connected API)**: Node.js (Express) with PostgreSQL (Google Cloud SQL)
 - **Database ORM**: Prisma (Supabase PostgreSQL for development)
 - **Authentication**: Firebase
-- **Hosting**: Firebase 
+- **Hosting**: Firebase
+
+## 📂 Project Structure
+
+The frontend is built with React and Vite, following a component-driven architecture with Firebase-based authentication and modular UI design for scalability and maintainability.
+
+```text
+WildGuard-Client/
+├── assets/
+│   └── screenshots/            # UI preview images used in README/demo
+├── public/
+│   └── favicon.png             # Static public assets
+├── src/
+│   ├── components/
+│   │   ├── ui/                 # Reusable UI components (cards, forms, dashboard, etc.)
+│   │   └── protectedRoutes.tsx # Route protection logic
+│   ├── context/
+│   │   └── AuthContext.tsx     # Global authentication state
+│   ├── firebase/               # Firebase integration (auth, interceptors, config)
+│   ├── lib/
+│   │   └── utils.ts            # Utility helpers
+│   ├── App.tsx                 # Root component
+│   ├── main.tsx                # Entry point
+│   ├── App.css
+│   └── index.css
+├── components.json             # UI config (ShadCN or similar)
+├── index.html                  # HTML entry (Vite)
+├── nginx.conf                  # Nginx config for deployment
+├── Dockerfile                  # Container configuration
+├── vite.config.ts              # Vite configuration
+├── tailwind.config.js          # Tailwind CSS config
+├── postcss.config.js
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── tsconfig.app.json
+├── tsconfig.node.json
+└── README.md
+```
+
 
 ## ⚙️ Installation
 
