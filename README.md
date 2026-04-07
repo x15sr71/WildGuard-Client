@@ -13,12 +13,12 @@ WildGuard is a platform designed to help people find the best NGOs & shelters fo
 <table align="center">
   <tr>
     <td align="center">
-      <img src="assets/screenshots/how-it-works.png" width="400"/><br/>
-      <b>How It Works</b>
-    </td>
-    <td align="center">
       <img src="assets/screenshots/results.png" width="400"/><br/><br/>
       <b>Animal Detection & Nearby NGO Recommendations</b>
+    </td>
+    <td align="center">
+      <img src="assets/screenshots/how-it-works.png" width="400"/><br/>
+      <b>How It Works</b>
     </td>
   </tr>
 </table>
