@@ -2,6 +2,37 @@
 
 WildGuard is a platform designed to help people find the best NGOs & shelters for wildlife in need. The client-side of WildGuard is built using React, Tailwind CSS, ShadCN UI, & Vite, providing a seamless & intuitive experience for users.
 
+## 📸 Screenshots
+
+> A glimpse into the WildGuard experience — enabling fast wildlife rescue coordination through AI and community support.
+
+<p align="center">
+  <img src="assets/screenshots/hero.png" width="800"/>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="assets/screenshots/how-it-works.png" width="400"/><br/>
+      <b>How It Works</b>
+    </td>
+    <td align="center">
+      <img src="assets/screenshots/results.png" width="400"/><br/><br/>
+      <b>Animal Detection & Nearby NGO Recommendations</b>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary>▶️ View more screens</summary>
+
+<br>
+<img src="assets/screenshots/footer.png" width="800"/>
+<img src="assets/screenshots/create-post.png" width="800"/><br/><br/>
+<img src="assets/screenshots/posts.png" width="800"/><br/>
+
+</details>
+
 ## 🌿 Features
 
 - **🔍 Search for NGOs & Organizations**: Users can easily find nearby NGOs and shelters for wildlife assistance.
